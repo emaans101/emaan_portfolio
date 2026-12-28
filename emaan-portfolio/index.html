@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emaan Fatima | Curiosity in motion</title>
+  <meta name="description" content="Emaan Fatima is an AI and Data Science student in Dubai working on Physical AI, robotics research, student communities and a startup.">
+  <meta name="author" content="Emaan Fatima">
+  <meta name="theme-color" content="#0D0717">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emaan Fatima | Curiosity in motion">
+  <meta property="og:description" content="Physical AI, robotics research, student leadership and a startup, from Dubai.">
+  <!-- After deployment, change this to the full address, for example https://your-site/assets/og.jpg -->
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emaan Fatima",
+    "description": "AI and Data Science student working on Physical AI and robotics",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Middlesex University Dubai" },
+    "sameAs": ["https://www.linkedin.com/in/emaan-fatima-798229334/", "https://github.com/emaans101"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icon sprite: every icon on the page is a <use> of one of these -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></symbol>
+    <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v7l-6.2 9A1.3 1.3 0 0 0 5 21h14a1.3 1.3 0 0 0 1.2-2L14 10V3M7 15h10"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 3h8v5a4 4 0 0 1-8 0zM8 5H4v2a4 4 0 0 0 4 4m8-6h4v2a4 4 0 0 1-4 4M12 12v6m-4 3h8m-6-3h4"/></symbol>
+    <symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a20 20 0 0 0 18 0M12 12v3"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-5 5 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></symbol>
+    <symbol id="i-nodes" viewBox="0 0 24 24"><circle cx="5" cy="7" r="2"/><circle cx="5" cy="17" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="7" r="2"/><circle cx="19" cy="17" r="2"/><path d="m6.7 8.2 3.6 2.6m0 2.4-3.6 2.6m7-5 3.6-2.6m-3.6 5 3.6 2.6"/></symbol>
+    <symbol id="i-sql" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m4 4V8m4 8v-6"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24"><path d="M4 8V4h4m8 0h4v4m0 8v4h-4m-8 0H4v-4"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11h-9l-4 4v-4H4zM8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9.5a13 13 0 0 1 18 0M6 13a8.5 8.5 0 0 1 12 0M9 16.3a4.3 4.3 0 0 1 6 0M12 19.5h.01"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4M6 10l6-6 6 6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5m0 2.2c0-1.4 1-2.2 2.2-2.2 1.3 0 1.8.9 1.8 2.2V16"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"/><path d="M10 10h4v4h-4zM9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3.5v6m0 5v6M3.5 12h6m5 0h6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M8 10.5h5"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 17a6.5 6.5 0 1 1 6 0v2H9zM10 22h4"/></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4c5-2.5 8 2.5 14 0v10c-6 2.5-9-2.5-14 0"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-3 0h6"/></symbol>
+    <symbol id="i-gazebo" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4.2 4.2 0 0 1 8-2 4.2 4.2 0 0 1 8 2c0 6-8 11-8 11z"/></symbol>
+    <symbol id="i-python" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></symbol>
+    <symbol id="i-opencv" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M11.8992.8525C8.735.8525 6.17 3.4175 6.17 6.5817c0 2.102 1.1321 3.9398 2.8198 4.9366l1.6412-2.7849c.0411-.0699.0176-.1593-.0495-.2048-.6233-.4227-1.0328-1.137-1.0328-1.947 0-1.298 1.0524-2.3504 2.3505-2.3504 1.2981 0 2.3505 1.0524 2.3505 2.3505 0 .8098-.4095 1.5242-1.0328 1.947-.0671.0454-.0907.1348-.0495.2047l1.6414 2.785c1.6878-.9969 2.8199-2.8346 2.8199-4.9367 0-3.1642-2.5653-5.7292-5.7295-5.7292zm-6.17 10.8366C2.565 11.6891 0 14.2541 0 17.4183c0 3.1642 2.565 5.7292 5.7292 5.7292 3.1798 0 5.8074-2.6995 5.7275-5.8762H8.2313c-.0847 0-.1513.0717-.1519.1564-.0082 1.266-1.0644 2.3411-2.3502 2.3411-1.2981 0-2.3505-1.0524-2.3505-2.3505 0-1.2982 1.0524-2.3505 2.3505-2.3505.34 0 .663.0724.9547.2022.0713.0318.1566.0077.1962-.0595l1.6464-2.7935c-.8273-.4636-1.7815-.7279-2.7973-.7279zm15.4424.7614l-1.6366 2.7878c-.041.07-.0172.1594.05.2048.624.4217 1.0348 1.1354 1.0363 1.9452.0022 1.298-1.0483 2.352-2.3465 2.3542-1.298.0023-2.3523-1.0482-2.3545-2.3462-.0015-.8098.4068-1.5248 1.0294-1.9486.067-.0457.0905-.1353.0492-.2051l-1.6464-2.7818c-1.6859.9998-2.8146 2.8394-2.811 4.9415.0056 3.1641 2.575 5.7248 5.7393 5.7192 3.1641-.0054 5.7246-2.575 5.7192-5.7392-.0037-2.1022-1.139-3.938-2.8284-4.9318z"/></symbol>
+    <symbol id="i-ros" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2.807 0C1.353 0 .173 1.22.173 2.722c0 1.504 1.18 2.723 2.634 2.723 1.455 0 2.635-1.22 2.635-2.723S4.262 0 2.807 0zM12 0c-1.455 0-2.634 1.22-2.634 2.722 0 1.504 1.18 2.723 2.634 2.723 1.455 0 2.634-1.22 2.634-2.723S13.454 0 12 0zm9.193 0c-1.455 0-2.635 1.22-2.635 2.722 0 1.504 1.18 2.723 2.635 2.723 1.455 0 2.634-1.22 2.634-2.723S22.647 0 21.193 0zM2.807 9.277C1.353 9.277.173 10.497.173 12s1.18 2.722 2.634 2.722c1.455 0 2.635-1.219 2.635-2.722 0-1.504-1.18-2.723-2.635-2.723zm9.193 0c-1.455 0-2.634 1.22-2.634 2.723s1.18 2.722 2.634 2.722c1.455 0 2.634-1.219 2.634-2.722 0-1.504-1.18-2.723-2.634-2.723zm9.193 0c-1.455 0-2.635 1.22-2.635 2.723s1.18 2.722 2.635 2.722c1.455 0 2.634-1.219 2.634-2.722 0-1.504-1.18-2.723-2.634-2.723zM2.807 18.555c-1.454 0-2.634 1.22-2.634 2.722C.173 22.781 1.353 24 2.807 24c1.455 0 2.635-1.22 2.635-2.723s-1.18-2.722-2.635-2.722zm9.193 0c-1.455 0-2.634 1.22-2.634 2.722C9.366 22.781 10.546 24 12 24c1.455 0 2.634-1.22 2.634-2.723s-1.18-2.722-2.634-2.722zm9.193 0c-1.455 0-2.635 1.22-2.635 2.722 0 1.504 1.18 2.723 2.635 2.723 1.455 0 2.634-1.22 2.634-2.723s-1.18-2.722-2.634-2.722z"/></symbol>
+    <symbol id="i-figma" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></symbol>
+    <symbol id="i-html" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></symbol>
+    <symbol id="i-css" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></symbol>
+    <symbol id="i-js" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></symbol>
+    <symbol id="i-cpp" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"/></symbol>
+    <symbol id="i-r" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2.746c-6.627 0-12 3.599-12 8.037 0 3.897 4.144 7.144 9.64 7.88V16.26c-2.924-.915-4.925-2.755-4.925-4.877 0-3.035 4.084-5.494 9.12-5.494 5.038 0 8.757 1.683 8.757 5.494 0 1.976-.999 3.379-2.662 4.272.09.066.174.128.258.216.169.149.25.363.372.544 2.128-1.45 3.44-3.437 3.44-5.631 0-4.44-5.373-8.038-12-8.038zm-2.111 4.99v13.516l4.093-.002-.002-5.291h1.1c.225 0 .321.066.549.25.272.22.715.982.715.982l2.164 4.063 4.627-.002-2.864-4.826s-.086-.193-.265-.383a2.22 2.22 0 00-.582-.416c-.422-.214-1.149-.434-1.149-.434s3.578-.264 3.578-3.826c0-3.562-3.744-3.63-3.744-3.63zm4.127 2.93l2.478.002s1.149-.062 1.149 1.127c0 1.165-1.149 1.17-1.149 1.17h-2.478zm1.754 6.119c-.494.049-1.012.079-1.54.088v1.807a16.622 16.622 0 002.37-.473l-.471-.891s-.108-.183-.248-.394c-.039-.054-.08-.098-.111-.137z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="bar" id="topbar">
+    <a class="brand" href="#home" aria-label="emaan. Back to the top">emaan<b>.</b></a>
+    <button class="menu-btn" id="menu" aria-controls="navlinks" aria-expanded="false">
+      <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><span>Menu</span>
+    </button>
+    <nav id="navlinks" aria-label="Main">
+      <span class="nav-pill" aria-hidden="true"></span>
+      <a href="#home" aria-current="location"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+      <a href="#about"><svg class="icon" aria-hidden="true"><use href="#i-about"/></svg>About</a>
+      <a href="#lab"><svg class="icon" aria-hidden="true"><use href="#i-lab"/></svg>My Lab</a>
+      <a href="#milestones"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>Milestones</a>
+      <a href="#experience"><svg class="icon" aria-hidden="true"><use href="#i-case"/></svg>Experience</a>
+      <a href="#gallery"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>Gallery</a>
+      <a class="nav-cta" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Let's Connect</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section class="hero" id="home">
+      <canvas class="motes" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="hand hello">Hey there, I'm Emaan!</p>
+          <h1 class="kinetic" aria-label="Curiosity in motion."><span aria-hidden="true">Curiosity</span><span aria-hidden="true">in motion.</span></h1>
+          <p class="intro">I'm an AI and Data Science student in Dubai, exploring Physical AI: robots that sense, decide and move. I research, build, lead student communities and design a startup along the way.</p>
+          <div class="actions">
+            <a class="btn solid" href="#lab">Explore my work</a>
+            <a class="btn" href="#about">Get to know me</a>
+          </div>
+          <p class="links">
+            <a href="https://www.linkedin.com/in/emaan-fatima-798229334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a href="https://github.com/emaans101" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </p>
+        </div>
+
+        <div class="orbit">
+          <div class="halo"></div>
+          <svg class="ring back" viewBox="0 0 600 600" aria-hidden="true">
+            <path d="M48 400a252 66 0 0 1 504 0" transform="rotate(-9 300 400)"/>
+            <path d="M66 408a234 104 0 0 1 468 0" transform="rotate(15 300 408)"/>
+          </svg>
+          <img class="portrait" src="assets/portrait-cutout.webp" width="583" height="428" alt="Emaan Fatima, smiling, wearing a denim shirt" fetchpriority="high">
+          <svg class="ring front" viewBox="0 0 600 600" aria-hidden="true">
+            <path d="M48 400a252 66 0 0 0 504 0" transform="rotate(-9 300 400)"/>
+            <path d="M66 408a234 104 0 0 0 468 0" transform="rotate(15 300 408)"/>
+          </svg>
+          <ul class="satellites" aria-label="What I'm interested in">
+            <li data-ring="0" data-at="0.28">Physical AI</li>
+            <li data-ring="0" data-at="0.62">Research</li>
+            <li data-ring="0" data-at="0.95">Innovation</li>
+            <li data-ring="1" data-at="0.11">Robotics</li>
+            <li data-ring="1" data-at="0.45">Entrepreneurship</li>
+            <li data-ring="1" data-at="0.78">Artificial Intelligence</li>
+          </ul>
+          <p class="hand orbit-note">always a student of life</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#wins"><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>Scroll to see my wins</a>
+    </section>
+
+    <section class="run wrap" id="wins" aria-labelledby="wins-h">
+      <div class="run-head">
+        <h2 id="wins-h">My year, win by win</h2>
+        <p>Five competitions between June and December 2026. Pick a win to see the project behind it.</p>
+      </div>
+      <div class="track">
+        <div class="ruler" aria-hidden="true"><i style="--m:0"><span>Jun</span></i><i style="--m:1"><span>Jul</span></i><i style="--m:2"><span>Aug</span></i><i style="--m:3"><span>Sep</span></i><i style="--m:4"><span>Oct</span></i><i style="--m:5"><span>Nov</span></i><i style="--m:6"><span>Dec</span></i><div class="lit"></div></div>
+        <ol>
+        <li class="down" style="--x:1"><a href="#learnova"><img src="assets/learnova-demo.webp" width="480" height="360" alt=""><time datetime="2026-06-03">3 June</time><b>Semi-final</b><span>Safe AI Cup, with Learnova AI</span></a></li>
+        <li class="down" style="--x:34.6"><a href="#aquagrid"><img src="assets/aqua-finalist.webp" width="1280" height="959" alt=""><time datetime="2026-08-14">14 August</time><b>Top 5</b><span>Green Campus Competition, with AquaGrid</span></a></li>
+        <li class="up first" style="--x:35.9"><a href="#pickerbot"><img src="assets/picker-team.webp" width="1280" height="960" alt=""><time datetime="2026-08-17">17 August</time><b>1st place</b><span>Cyberwave Builders Program, with PickerBot</span></a></li>
+        <li class="up third" style="--x:80.5"><a href="#rta-pulse"><img src="assets/rta-team.webp" width="800" height="450" alt=""><time datetime="2026-11-20">20 November</time><b>3rd place</b><span>RTA Future Move Hackathon, with RTA Pulse</span></a></li>
+        <li class="down end" style="--x:89.4"><a href="#ayn"><img src="assets/ayn-stage.webp" width="800" height="600" alt=""><time datetime="2026-12">December</time><b>Top 7</b><span>Meta Wearables Studio, with Ayn at GITEX Global</span></a></li>
+        </ol>
+        <p class="playhead">Now</p>
+      </div>
+    </section>
+
+    <section class="now wrap" id="now" aria-labelledby="now-h">
+      <h2 id="now-h">Currently working on</h2>
+      <ul>
+        <li><a href="#quadruped"><strong>A robot that finds its own way</strong><span>Autonomous navigation research at STARS Lab</span></a></li>
+        <li><a href="#startup"><strong>Network.I</strong><span>Chief Design Officer of an AI networking startup</span></a></li>
+        <li><a href="#experience"><strong>Cyberwave at MDX Dubai</strong><span>Leading a new Physical AI student chapter</span></a></li>
+        <li><a href="#experience"><strong>Odoo Tech Club</strong><span>Founding President, bringing ERP to students</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="wrap section" id="about">
+      <div class="about-grid">
+        <figure class="about-photo rv">
+          <img src="assets/portrait-casual.webp" width="1254" height="1254" loading="lazy" alt="Emaan in a plum T-shirt against a teal wall">
+          <figcaption class="hand">curious by nature</figcaption>
+        </figure>
+        <div class="about-copy">
+          <h2>More than a degree.</h2>
+          <p class="lead">I'm an enthusiastic learner who is always looking for something new to explore. AI caught my attention before university, when I saw how quickly it was evolving and how it could change the world.</p>
+          <p>I've always been fascinated by how ideas turn into innovations. That curiosity has led me to fields as different as robotics and DNA data storage, the future of how we preserve the world's information.</p>
+          <p>At Middlesex University Dubai, that curiosity grew into a passion for Physical AI, where robotics and artificial intelligence come together. I balance my academics with research, competitions, community leadership and entrepreneurship.</p>
+          <p>My ambition is to go deeper into Physical AI, contribute to meaningful research and eventually build a business of my own. For me, technology isn't just machines and code. It's about shaping a future that matters.</p>
+          <p>Away from the lab, I love travelling, exploring new places, meeting people from different cultures and going to the gym.</p>
+        </div>
+      </div>
+
+      <figure class="creed"><blockquote><p><span class="q">“</span>Challenges are opportunities for growth.<span class="q">”</span></p></blockquote><figcaption class="hand">- Emaan</figcaption></figure>
+
+      <div class="study">
+        <div class="study-side">
+          <h3>Education</h3>
+          <img src="assets/edu-stall.webp" width="566" height="850" loading="lazy" alt="Emaan at the Computing Society stall at Middlesex University Dubai">
+        </div>
+        <dl>
+          <div>
+            <dt><span>2025 to 2028 <i>expected</i></span>BSc Honours Artificial Intelligence and Data Science</dt>
+            <dd>Middlesex University Dubai</dd>
+          </div>
+          <div>
+            <dt><span>2024 to 2025</span>International Foundation Programme</dt>
+            <dd>Computer Science, Technology and Engineering</dd>
+          </div>
+        </dl>
+        <p>I was among the top students in my class, and was selected as a <a href="#sla">Student Learning Assistant</a> because of it. I now support junior students and help them understand technical concepts.</p>
+      </div>
+    </section>
+
+    <!-- Signature: a robot arm that packs Emaan's six areas into a toolkit -->
+    <section class="bench" id="parts" aria-labelledby="parts-h">
+      <div class="wrap bench-grid">
+        <div class="bench-copy">
+          <h2 id="parts-h">What I love working on</h2>
+          <p>These are the six areas I put my time into. Pick one to see where I've used it, and the robot arm will pack it into my toolkit, just like PickerBot packs parts into a box.</p>
+          <div class="parts" role="group" aria-label="My six areas">
+            <button data-part="0" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg>Physical AI</button>
+            <button data-part="1" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-wheel"/></svg>Robotics</button>
+            <button data-part="2" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Research</button>
+            <button data-part="3" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>Entrepreneurship</button>
+            <button data-part="4" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg>Leadership</button>
+            <button data-part="5" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>Public speaking</button>
+          </div>
+          <div class="part-info" aria-live="polite">
+            <p data-info="0"><strong>Physical AI</strong> is where robotics and AI meet, and the field I most want to go deeper into. <a href="#pickerbot">See PickerBot</a></p>
+            <p data-info="1"><strong>Robotics</strong> is how ideas get wheels, legs and grippers. I work with robotic arms and a quadruped. <a href="#quadruped">See the quadruped</a></p>
+            <p data-info="2"><strong>Research</strong> is how I approach everything: find the evidence, question it, then build. <a href="#speaking">See my research talk</a></p>
+            <p data-info="3"><strong>Entrepreneurship</strong> is where I want this to lead. I'm already designing a startup. <a href="#startup">See Network.I</a></p>
+            <p data-info="4"><strong>Leadership</strong> means creating chances for other students to learn, collaborate and build. <a href="#experience">See the communities I lead</a></p>
+            <p data-info="5"><strong>Public speaking</strong> is part of how I work, from research talks at university to presenting at GITEX. <a href="#speaking">See where I've spoken</a></p>
+          </div>
+          <p class="bench-actions"><button class="btn" id="assemble">Pack all six</button></p>
+        </div>
+        <svg class="stage" id="stage" viewBox="0 84 900 436" role="img" aria-label="A line drawing of a robotic arm on a workbench, with six icons beside it and an empty toolkit"></svg>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="wrap section skills" id="skills" aria-labelledby="skills-h">
+      <div class="head">
+        <h2 id="skills-h">My skills and tools</h2>
+        <p>What I build with, from robot arms to web apps.</p>
+      </div>
+      <div class="tools">
+        <div>
+          <h3>Programming</h3>
+          <ul class="logos"><li><img src="assets/logos/python.svg" width="60" height="60" loading="lazy" alt="">Python</li><li><img src="assets/logos/cpp.svg" width="60" height="60" loading="lazy" alt="">C++</li><li><img src="assets/logos/c.svg" width="60" height="60" loading="lazy" alt="">C</li><li><img src="assets/logos/r.svg" width="60" height="60" loading="lazy" alt="">R</li><li><svg class="icon" aria-hidden="true"><use href="#i-sql"/></svg>SQL</li></ul>
+        </div>
+        <div>
+          <h3>Robotics and vision</h3>
+          <ul class="logos"><li><img src="assets/logos/ros.svg" width="60" height="60" loading="lazy" alt="">ROS 2</li><li><img src="assets/logos/gazebo.svg" width="60" height="60" loading="lazy" alt="">Gazebo</li><li><img src="assets/logos/opencv.svg" width="60" height="60" loading="lazy" alt="">OpenCV</li></ul>
+        </div>
+        <div>
+          <h3>AI and data</h3>
+          <ul class="logos"><li><img src="assets/logos/gemini.svg" width="60" height="60" loading="lazy" alt="">Gemini API</li><li><img src="assets/logos/neo4j.svg" width="60" height="60" loading="lazy" alt="">Neo4j</li><li><img src="assets/logos/dataiku.svg" width="60" height="60" loading="lazy" alt="">Dataiku</li></ul>
+        </div>
+        <div>
+          <h3>Web development</h3>
+          <ul class="logos"><li><img src="assets/logos/html.svg" width="60" height="60" loading="lazy" alt="">HTML</li><li><img src="assets/logos/css.svg" width="60" height="60" loading="lazy" alt="">CSS</li><li><img src="assets/logos/js.svg" width="60" height="60" loading="lazy" alt="">JavaScript</li><li><img src="assets/logos/flask.svg" width="60" height="60" loading="lazy" alt="">Flask</li><li><img src="assets/logos/github.svg" width="60" height="60" loading="lazy" alt="">GitHub</li></ul>
+        </div>
+        <div>
+          <h3>Design and business</h3>
+          <ul class="logos"><li><img src="assets/logos/figma.svg" width="60" height="60" loading="lazy" alt="">Figma</li><li><img src="assets/logos/canva.svg" width="60" height="60" loading="lazy" alt="">Canva</li><li><img src="assets/logos/photoshop.svg" width="60" height="60" loading="lazy" alt="">Photoshop</li><li><img src="assets/logos/lovable.svg" width="60" height="60" loading="lazy" alt="">Lovable</li><li><img src="assets/logos/odoo.svg" width="60" height="60" loading="lazy" alt="">Odoo</li></ul>
+        </div>
+        <div>
+          <h3>What I use them for</h3>
+          <ul class="areas"><li><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg>Physical AI</li><li><svg class="icon" aria-hidden="true"><use href="#i-wheel"/></svg>Robot manipulation</li><li><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>Computer vision</li><li><svg class="icon" aria-hidden="true"><use href="#i-frame"/></svg>Object detection</li><li><svg class="icon" aria-hidden="true"><use href="#i-nodes"/></svg>Machine learning</li><li><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Deep learning</li><li><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>Chatbot development</li><li><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg>Internet of Things</li><li><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>Research</li><li><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg>Pitching ideas</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MY LAB ============ -->
+    <section class="wrap section" id="lab">
+      <div class="head">
+        <h2>Intelligence beyond the screen.</h2>
+        <p>Real problems, hands-on experiments, and a curiosity that never stops.</p>
+      </div>
+
+      <article class="picker" id="pickerbot">
+        <button class="ph main rv" data-group="picker" data-id="picker-main"><img src="assets/picker-main.webp" width="720" height="1280" loading="lazy" alt="Emaan demonstrating PickerBot with the SO-101 robotic arm at a workbench"></button>
+        <p class="hand demo-note">mid-demo with the SO-101</p>
+        <div class="picker-title">
+          <h3>PickerBot</h3>
+          <p class="lead">A robotic arm that reads a parts list and assembles a kit.</p>
+        </div>
+        <button class="ph team rv" data-group="picker" data-id="picker-team"><img src="assets/picker-team.webp" width="1280" height="960" loading="lazy" alt="The PickerBot team in front of their presentation screen"></button>
+        <div class="picker-copy">
+          <p class="prize"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>First place, Group Build category<span>Cyberwave Builders Program, 2026</span></p>
+          <p>Over six weeks we set up an SO-101 arm and trained it to recognise components from an Arduino kit and place them in a box. Cohort 2 brought together over 100 developers from around the world, and winning it is one of my proudest achievements.</p>
+          <p>We've since presented PickerBot to faculty at Middlesex University Dubai, including Professor Klaus Dodds.</p>
+          <h4>My part in it</h4>
+          <ul class="ticks">
+            <li>Led and managed the team</li>
+            <li>Built the voice-command trigger</li>
+            <li>Helped collect robotic arm data</li>
+            <li>Helped set up the hardware</li>
+          </ul>
+          <a class="more-link" href="https://github.com/emaans101/cyberwave_S0101_voice_commad_SDK" target="_blank" rel="noopener">Voice-command code on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+        <div class="picker-extra">
+          <button class="ph rv" data-group="picker" data-id="picker-collage"><img src="assets/picker-collage.webp" width="800" height="800" loading="lazy" alt="Collage of the workbench, cameras and team while PickerBot was being developed"></button>
+          <button class="ph paper rv" data-group="picker" data-id="cyberwave-cert"><img src="assets/cyberwave-cert.webp" width="1280" height="904" loading="lazy" alt="Cyberwave Builders Program certificate for the Physical AI Cohort"></button>
+        </div>
+      </article>
+
+      <article class="quad" id="quadruped">
+        <div class="quad-copy">
+          <p class="status"><i aria-hidden="true"></i>Research in progress at STARS Lab</p>
+          <h3>Autonomous quadruped</h3>
+          <p class="lead">Can a robot fetch lunch without being told the route?</p>
+          <p>I'm working with a research team and the AgiBot D1 Max. Our objective is for it to navigate to the university food court on its own, collect food and come back, without relying on a hard-coded path. We're still working towards it.</p>
+          <svg class="route" viewBox="0 0 520 170" role="img" aria-label="Sketch of the research objective: from STARS Lab to the food court and back">
+            <path class="route-out" pathLength="1" d="M52 96C120 20 170 150 250 84S390 62 460 86"/>
+            <path class="route-back" d="M462 100C400 168 330 96 250 122S120 150 58 112"/>
+            <circle cx="48" cy="100" r="9"/><circle cx="468" cy="92" r="9"/>
+            <text x="14" y="66">STARS Lab</text><text x="506" y="56" text-anchor="end">Food court</text>
+          </svg>
+        </div>
+        <button class="ph main rv" data-group="d1" data-id="d1"><img src="assets/d1.webp" width="451" height="800" loading="lazy" alt="Emaan operating the AgiBot D1 Max quadruped with a controller, beside two colleagues"></button>
+        <div class="quad-side">
+          <button class="ph rv" data-group="d1" data-id="d1-team"><img src="assets/d1-team.webp" width="800" height="451" loading="lazy" alt="The STARS Lab research team standing with the AgiBot D1 Max"></button>
+          <button class="ph rv" data-group="d1" data-id="robotics-group"><img src="assets/robotics-group.webp" width="1280" height="721" loading="lazy" alt="STARS Lab robotics group"></button>
+        </div>
+      </article>
+    </section>
+
+    <article class="ayn" id="ayn" aria-labelledby="ayn-h">
+      <div class="wrap ayn-grid">
+        <div class="ayn-logo"><img src="assets/ayn-logo.webp" width="457" height="378" loading="lazy" alt="Ayn: a handwritten wordmark beneath a sketch of glasses"></div>
+        <div class="ayn-copy">
+          <h3 id="ayn-h">Ayn helps people with low vision do everyday things more independently.</h3>
+          <p>Our team of three spent a month developing and testing this AI-powered app on Ray-Ban Meta glasses. We were one of the top 7 teams in Cohort 1 of the Meta Wearables Studio, and presented Ayn on the CyberE71 stage at GITEX Global 2026.</p>
+          <p>The prototype explores visual assistance, reading medicine labels aloud, noticing obstacles, reaching loved ones when needed, and voice-based help with daily tasks.</p>
+          <p class="fine">Ayn is a prototype. It has not been clinically validated and does not give medical advice.</p>
+        </div>
+        <div class="col one">
+          <button class="ph stage-shot rv" data-group="ayn" data-id="ayn-stage"><img src="assets/ayn-stage.webp" width="800" height="600" loading="lazy" alt="Presenting Ayn on the CyberE71 stage at GITEX"></button>
+          <button class="ph b rv" data-group="ayn" data-id="ayn-exhibit"><img src="assets/ayn-exhibit.webp" width="1600" height="900" loading="lazy" alt="Exhibiting Ayn at GITEX"></button>
+        </div>
+        <button class="ph phone rv" data-group="ayn" data-id="ayn-app"><img src="assets/ayn-app.webp" width="738" height="1600" loading="lazy" alt="Ayn companion app home screen"></button>
+        <div class="col two">
+          <button class="ph feat rv" data-group="ayn" data-id="ayn-feature"><img src="assets/ayn-feature.webp" width="738" height="423" loading="lazy" alt="Ayn prototype reading the name and strength of a medicine aloud"></button>
+          <button class="ph a rv" data-group="ayn" data-id="ayn-team"><img src="assets/ayn-team.webp" width="1280" height="960" loading="lazy" alt="Emaan with the Ayn team at the exhibition"></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="wrap section pulse" id="rta-pulse" aria-labelledby="pulse-h">
+      <button class="ph solo rv" data-group="rta" data-id="rta-solo"><img src="assets/rta-solo.webp" width="960" height="1200" loading="lazy" alt="Emaan holding the AED 5,000 third-place cheque at Dubai Future Week"></button>
+      <div class="pulse-copy">
+        <h3 id="pulse-h">RTA Pulse</h3>
+        <p class="lead">What if you could test a new bus schedule before a single bus moves?</p>
+        <p>RTA Pulse is an AI-powered planning tool that predicts bus delays caused by traffic congestion. It lets RTA, Dubai's transport authority, simulate and test schedule changes before using them in the real world. We built it with Dataiku and real RTA data.</p>
+        <p class="prize"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>Third place, RTA Future Move Hackathon<span>35 students in 7 teams from across the UAE, with the final pitch at Emirates Towers</span></p>
+      </div>
+      <div class="pulse-pair">
+        <button class="ph rv" data-group="rta" data-id="rta-team"><img src="assets/rta-team.webp" width="800" height="450" loading="lazy" alt="The four members of the RTA Pulse team with their cheque"></button>
+        <button class="ph rv" data-group="rta" data-id="rta-stage"><img src="assets/rta-stage.webp" width="800" height="450" loading="lazy" alt="The RTA Pulse team on stage at the award ceremony"></button>
+      </div>
+    </article>
+
+    <div class="wrap section duo">
+      <article class="aqua">
+        <button class="ph rv" data-group="aqua" data-id="aqua-pitch"><img src="assets/aqua-pitch.webp" width="1280" height="959" loading="lazy" alt="Emaan presenting AquaGrid on stage at Khalifa University"></button>
+        <div id="aquagrid">
+          <h3>AquaGrid</h3>
+          <p>An AI-powered circular aquaponics system for greener campuses. Black soldier fly larvae turn cafeteria food scraps into protein-rich feed, the feed raises fish, and the fish help grow fresh food. AI monitors and optimises the loop.</p>
+          <p>We reached the top 5 out of around 80 teams in the Green Campus Competition, and pitched it at Khalifa University in Abu Dhabi in August 2026.</p>
+        </div>
+      </article>
+      <article class="learnova" id="learnova">
+        <button class="ph rv" data-group="learnova" data-id="learnova-demo"><img src="assets/learnova-demo.webp" width="480" height="360" loading="lazy" alt="Emaan and teammates at the Learnova AI exhibition table"></button>
+        <button class="ph rv" data-group="learnova" data-id="learnova-poster"><img src="assets/learnova-poster.webp" width="480" height="194" loading="lazy" alt="Learnova AI poster presentation"></button>
+        <div>
+          <h3>Learnova AI</h3>
+          <p>An adaptive learning engine that identifies how each student learns and adjusts the content to suit them. I led our team of three to the Safe AI Cup semi-finals, and we later presented it to the Provost and faculty at the MIH Student Showcase.</p>
+          <a class="more-link" href="https://github.com/emaans101/Learnova-AI" target="_blank" rel="noopener">Learnova AI on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+        </div>
+      </article>
+      <aside class="repos" aria-labelledby="repos-h">
+        <h3 id="repos-h">More on my GitHub</h3>
+        <ul>
+          <li><a href="https://github.com/emaans101/Learning-Object-Detetection-" target="_blank" rel="noopener"><strong>Object detection</strong><span>Shape detection with Python and OpenCV</span><svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://github.com/emaans101/Multi-Domain-Intelligence-Platform" target="_blank" rel="noopener"><strong>Multi-Domain Intelligence Platform</strong><span>A Streamlit web app with secure sign-in, in Python</span><svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://github.com/emaans101" target="_blank" rel="noopener"><strong>All repositories</strong><span>Robotics, computer vision, machine learning and web</span><svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <!-- ============ MILESTONES ============ -->
+    <section class="wrap section" id="milestones">
+      <div class="head">
+        <h2>Small steps. Big milestones.</h2>
+        <p>The experiences that challenged me and helped me grow.</p>
+      </div>
+      <div class="podium">
+        <article class="first">
+          <button class="ph" data-group="picker" data-id="picker-team"><img src="assets/picker-team.webp" width="1280" height="960" loading="lazy" alt="The winning PickerBot team"></button>
+          <div class="step">
+            <h3><b><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>1st place</b>Cyberwave Physical AI competition</h3>
+            <p>PickerBot won the Group Build category, in a programme with over 100 developers worldwide. <a href="#pickerbot">See PickerBot</a></p>
+          </div>
+        </article>
+        <article class="third">
+          <button class="ph" data-group="rta" data-id="rta-team"><img src="assets/rta-team.webp" width="800" height="450" loading="lazy" alt="Emaan's team holding their AED 5,000 third-place cheque"></button>
+          <div class="step">
+            <h3><b><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg>3rd place</b>RTA Future Move Hackathon</h3>
+            <p>RTA Pulse won our team AED 5,000 at Dubai Future Week on 20 November 2026. <a href="#rta-pulse">See RTA Pulse</a></p>
+          </div>
+        </article>
+      </div>
+      <div class="wins">
+        <ol class="win-list">
+          <li>
+            <h3><b>Top 7</b>Meta Wearables Studio, Cohort 1</h3>
+            <p>Ayn, our app for smart glasses, was selected among the top seven teams.</p>
+            <button class="ph" data-group="ayn" data-id="ayn-cybere71"><img src="assets/ayn-cybere71.webp" width="1280" height="960" loading="lazy" alt="The UAE Wearables Studio cohort at the CyberE71 award ceremony"></button>
+          </li>
+          <li>
+            <h3><b>On stage</b>Presenting Ayn at GITEX</h3>
+            <p>We showed our prototype to a live audience on the CyberE71 stage.</p>
+            <button class="ph" data-group="ayn" data-id="ayn-stage"><img src="assets/ayn-stage.webp" width="800" height="600" loading="lazy" alt="Presenting Ayn on the CyberE71 stage"></button>
+          </li>
+          <li>
+            <h3><b>Top 5</b>Green Campus Competition</h3>
+            <p>AquaGrid was a finalist out of around 80 teams, presented at Khalifa University.</p>
+            <button class="ph" data-group="aqua" data-id="aqua-finalist"><img src="assets/aqua-finalist.webp" width="1280" height="959" loading="lazy" alt="The AquaGrid team holding their finalist passes"></button>
+          </li>
+          <li>
+            <h3><b>Semi-final</b>Safe AI Cup 2026</h3>
+            <p>I led the Learnova AI team to the semi-finals with an adaptive learning engine.</p>
+            <button class="ph" data-group="learnova" data-id="learnova-demo"><img src="assets/learnova-demo.webp" width="480" height="360" loading="lazy" alt="The Learnova AI team at their exhibition table"></button>
+          </li>
+          <li>
+            <h3><b>High potential</b>Dubai App Championship</h3>
+            <p>Network.I was pre-selected as a High Potential Team.</p>
+            <button class="ph logo" data-group="network" data-id="network"><img src="assets/network.webp" width="400" height="400" loading="lazy" alt="Network.I app logo"></button>
+          </li>
+          <li>
+            <h3><b>Selected</b>Student Learning Assistant</h3>
+            <p>Chosen for strong academic performance to support junior students.</p>
+            <p class="ph words hand">learning it, then passing it on</p>
+          </li>
+        </ol>
+        <div class="win-stage" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="wrap section" id="experience">
+      <div class="head">
+        <h2>Building with people.</h2>
+        <p>Technology is most meaningful when it brings people together.</p>
+      </div>
+
+      <div class="roles">
+        <article class="role odoo">
+          <button class="ph rv" data-group="odoo" data-id="odoo-team"><img src="assets/odoo-team.webp" width="800" height="450" loading="lazy" alt="Emaan with members of the Odoo community at Middlesex University Dubai"></button>
+          <h3>Founding President</h3>
+          <p class="org">Odoo Tech Club<span>September 2026 to present</span></p>
+          <p>I founded the club after engaging with Odoo's community, to help students explore ERP systems, and hosted our first workshop series in October 2026. It grew out of two Odoo bootcamps, where I worked on a real estate application and, with a team, a clinic management ERP.</p>
+        </article>
+
+        <article class="role chapter">
+          <h3>University Chapter Lead</h3>
+          <p class="org">Cyberwave, Middlesex University Dubai<span>December 2026 to present</span></p>
+          <p>I connect students with Cyberwave's global robotics community and help them learn Physical AI by doing it, in simulation and on real hardware.</p>
+          <p class="figures"><span><b>61</b> registrations</span><span><b>~30</b> attendees</span></p>
+          <p class="fine">for Robot Arm Showdown, a workshop where students built and programmed an SO-101 in simulation</p>
+        </article>
+
+        <article class="role mih">
+          <button class="ph rv" data-group="mih" data-id="mih-vp"><img src="assets/mih-vp.webp" width="1600" height="1200" loading="lazy" alt="Middlesex Innovation Hub team meeting, with Emaan in front"></button>
+          <h3>Vice President</h3>
+          <p class="org">Middlesex Innovation Hub<span>September 2026 to present</span></p>
+          <p>I promote student innovation and entrepreneurship, organise events, work with other university communities and represent MIH at stalls. I joined as a Student Body Member in November 2025, and supported the MDXcelerator 2026 Final Pitch.</p>
+          <div class="pair">
+            <button class="ph rv" data-group="mih" data-id="mih-team"><img src="assets/mih-team.webp" width="703" height="409" loading="lazy" alt="The Middlesex Innovation Hub student body"></button>
+            <button class="ph rv" data-group="mih" data-id="mih-stall"><img src="assets/mih-stall.webp" width="369" height="800" loading="lazy" alt="Students at the Middlesex Innovation Hub stall"></button>
+          </div>
+        </article>
+
+        <article class="role mcs">
+          <div class="pair">
+            <button class="ph rv" data-group="mcs" data-id="mcs-role"><img src="assets/mcs-role.webp" width="1600" height="1600" loading="lazy" alt="Announcement graphic: Emaan, Events Coordinator of the MDX Computing Society"></button>
+            <button class="ph rv" data-group="mcs" data-id="mcs-team"><img src="assets/mcs-team.webp" width="1080" height="1350" loading="lazy" alt="MDX Computing Society team, captioned: Different roles. One shared vision."></button>
+          </div>
+          <h3>Events Coordinator</h3>
+          <p class="org">MDX Computing Society<span>August 2026 to present</span></p>
+          <p>I plan events and coordinate activities that help students learn, collaborate and build technical skills. I joined as AI and Data Science Lead in October 2025, organising workshops that introduced students to emerging AI.</p>
+          <button class="ph stall rv" data-group="mcs" data-id="mcs-stall"><img src="assets/mcs-stall.webp" width="800" height="800" loading="lazy" alt="Emaan and a fellow student at the Computing Society stall"></button>
+        </article>
+
+        <article class="role stars">
+          <button class="ph rv" data-group="sra" data-id="robotics-group"><img src="assets/robotics-group.webp" width="1280" height="721" loading="lazy" alt="STARS Lab student research assistants and faculty"></button>
+          <h3>Student Research Assistant</h3>
+          <p class="org">STARS Lab<span>October 2025 to present</span></p>
+          <p>I developed a research proposal with faculty guidance, and contribute to research on robotic arms and autonomous quadrupeds. I also take part in technical workshops and help host university events.</p>
+        </article>
+
+        <article class="role sla" id="sla">
+          <h3>Student Learning Assistant</h3>
+          <p class="org">Middlesex University Dubai<span>September 2026 to present</span></p>
+          <p class="big">I help junior students get comfortable with technical concepts, and confident enough to try the next one.</p>
+        </article>
+
+        <article class="role cert">
+          <button class="ph paper rv" data-group="svl" data-id="voice-cert"><img src="assets/voice-cert.webp" width="1280" height="923" loading="lazy" alt="Student Voice Leader certificate, 2025 to 2026"></button>
+          <div>
+            <h3>Student Voice Leader</h3>
+            <p class="org">Middlesex University Dubai<span>October 2025 to June 2026</span></p>
+            <p>Elected by my professors and peers, I represented AI and Data Science students, gathered their feedback and worked with faculty to improve the student experience.</p>
+          </div>
+        </article>
+
+        <article class="role cert">
+          <button class="ph paper rv" data-group="gaotek" data-id="gaotek-cert"><img src="assets/gaotek-cert.webp" width="1287" height="994" loading="lazy" alt="GAOTek certificate of training in content writing, as a team leader"></button>
+          <div>
+            <h3>AI Content Writing Intern and Squad Leader</h3>
+            <p class="org">GAOTek Inc., virtual internship<span>April to October 2025</span></p>
+            <p>I completed a three-month internship writing about AI, then took on more responsibility as a team leader and Squad Leader.</p>
+          </div>
+        </article>
+      </div>
+      <p class="collab">I also work closely with the Google Developer Groups on Campus team to collaborate on and host university events, including our Cybersecurity Awareness Month session.</p>
+    </section>
+
+    <section class="startup" id="startup" aria-labelledby="startup-h">
+      <div class="wrap startup-grid">
+        <div>
+          <div class="app"><span class="app-icon"><img src="assets/network.webp" width="400" height="400" loading="lazy" alt="Network.I logo"></span><p><strong>Network.I</strong>Chief Design Officer, June 2026 to present</p></div>
+          <h2 id="startup-h">United by the same purpose.</h2>
+          <p class="lead">Network.I is an AI-powered networking startup that matches professionals by what they're actually trying to do.</p>
+          <p>It helps people discover relevant professionals, opportunities and communities beyond geographical boundaries. I helped bring our first working version to life, and we were pre-selected as a High Potential Team in the Dubai App Championship.</p>
+          <a class="btn solid" href="https://www.linkedin.com/company/network-i-app/posts/" target="_blank" rel="noopener">Follow Network.I on LinkedIn</a>
+        </div>
+        <svg class="match" viewBox="0 0 560 460" role="img" aria-label="Two people linked by shared goals, interests, intentions, ambitions and career direction">
+          <defs><linearGradient id="nw" x1="0" x2="1"><stop stop-color="#3f7bff"/><stop offset="1" stop-color="#b44cf5"/></linearGradient></defs>
+          <g class="threads">
+            <path d="M80 230C150 60 200 50 280 50S410 60 480 230"/><path d="M80 230C150 140 210 140 280 140S410 140 480 230"/><path d="M80 230H480"/><path d="M80 230C150 320 210 320 280 320S410 320 480 230"/><path d="M80 230C150 400 200 410 280 410S410 400 480 230"/>
+          </g>
+          <g class="who"><circle cx="80" cy="230" r="40"/><circle cx="80" cy="220" r="11"/><path d="M60 250a20 18 0 0 1 40 0"/><circle cx="480" cy="230" r="40"/><circle cx="480" cy="220" r="11"/><path d="M460 250a20 18 0 0 1 40 0"/></g>
+          <g class="why">
+            <rect x="215" y="28" width="130" height="44" rx="22"/><text x="280" y="56">Goals</text>
+            <rect x="215" y="118" width="130" height="44" rx="22"/><text x="280" y="146">Interests</text>
+            <rect x="215" y="208" width="130" height="44" rx="22"/><text x="280" y="236">Intentions</text>
+            <rect x="215" y="298" width="130" height="44" rx="22"/><text x="280" y="326">Ambitions</text>
+            <rect x="195" y="388" width="170" height="44" rx="22"/><text x="280" y="416">Career direction</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="wrap section" id="speaking" aria-labelledby="speaking-h">
+      <div class="head">
+        <h2 id="speaking-h">Ideas are meant to be shared.</h2>
+        <p>Talks, sessions and events I've been part of, on stage and behind it.</p>
+      </div>
+      <div class="talks">
+        <button class="ph rv" data-group="speaker" data-id="speaker"><img src="assets/speaker.webp" width="1600" height="900" loading="lazy" alt="Emaan beside a slide that reads: Welcome our speaker, Emaan Fatima"></button>
+        <div>
+          <h3>Invited speaker, Student Research Society</h3>
+          <p>I shared how I approach research as an AI and Data Science student, in coursework, competitions and projects, from finding academic evidence to evaluating it.</p>
+        </div>
+        <button class="ph tall rv" data-group="speaker" data-id="research-talk"><img src="assets/research-talk.webp" width="900" height="1600" loading="lazy" alt="Emaan explaining the steps of the research process"></button>
+      </div>
+
+      <div class="reel-head">
+        <h3>Events along the way</h3>
+        <p class="reel-nav"><button class="round" data-reel="-1" aria-label="Previous events"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button><button class="round" data-reel="1" aria-label="More events"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button></p>
+      </div>
+      <ul class="reel" id="reel" tabindex="0" aria-label="Events, scrolls sideways">
+        <li><button class="ph" data-group="huawei" data-id="huawei-host"><img src="assets/huawei-host.webp" width="592" height="397" loading="lazy" alt="Hosting the Huawei session on AI and building intelligent applications"></button><strong>Huawei AI session</strong><span>Helped host an industry session on building intelligent applications</span></li>
+        <li><button class="ph" data-group="prototype" data-id="prototype"><img src="assets/prototype.webp" width="1600" height="900" loading="lazy" alt="Organisers of From Idea to Prototype"></button><strong>From Idea to Prototype</strong><span>MCS and MIH, together</span></li>
+        <li><button class="ph" data-group="devfest" data-id="devfest"><img src="assets/devfest.webp" width="1600" height="1200" loading="lazy" alt="Group photograph at Google DevFest"></button><strong>Google DevFest Dubai</strong><span>Attended with the GDG on Campus team</span></li>
+        <li><button class="ph" data-group="huawei" data-id="huawei-team"><img src="assets/huawei-team.webp" width="1600" height="900" loading="lazy" alt="The AI chatbots workshop event team"></button><strong>Learn to Build AI Chatbots</strong><span>Huawei workshop we hosted at STARS Lab, with a hands-on project</span></li>
+        <li><button class="ph" data-group="odoo" data-id="workshop-group"><img src="assets/workshop-group.webp" width="1600" height="900" loading="lazy" alt="Students after a technical workshop"></button><strong>Technical workshop</strong><span>Middlesex University Dubai</span></li>
+        <li><button class="ph" data-group="keystrike" data-id="faculty-event"><img src="assets/faculty-event.webp" width="800" height="600" loading="lazy" alt="Emaan with the Keystrike guests at the Cybersecurity Awareness Month session"></button><strong>Keystrike</strong><span>I hosted this guest talk for Cybersecurity Awareness Month, October 2026</span></li>
+        <li><button class="ph" data-group="keystrike" data-id="keystrike"><img src="assets/keystrike.webp" width="1600" height="955" loading="lazy" alt="Audience at the Keystrike session"></button><strong>A full room for Keystrike</strong><span>MDX Computing Society with GDG on Campus</span></li>
+        <li><button class="ph" data-group="exkey" data-id="exkey"><img src="assets/exkey.webp" width="1600" height="976" loading="lazy" alt="Operation EXKEY event team"></button><strong>Operation EXKEY</strong><span>University event</span></li>
+      </ul>
+      <ul class="also">
+        <li class="wide">
+          <div class="strip"><button class="ph" style="--r:2.35" data-group="welcome" data-id="welcome-seniors"><img src="assets/welcome-seniors.webp" width="1600" height="680" loading="lazy" alt="Emaan and fellow senior students lined up at the front of the Meet Your Seniors session"></button><button class="ph" style="--r:1.905" data-group="welcome" data-id="welcome-panel"><img src="assets/welcome-panel.webp" width="1600" height="840" loading="lazy" alt="Emaan standing with fellow seniors while one of them speaks to new students"></button></div>
+          <strong>Welcome Week, September 2026</strong>
+          <span>Spoke at the Meet Your Seniors session about life as an AI and Data Science student, and introduced the Computing Society to the new intake.</span>
+        </li>
+        <li style="--r:1.333">
+          <button class="ph" style="--r:1.333" data-group="gisec" data-id="gisec"><img src="assets/gisec.webp" width="800" height="600" loading="lazy" alt="A group selfie with friends on the GISEC Global exhibition floor"></button>
+          <strong>GISEC Global 2026</strong>
+          <span>Explored cybersecurity and met the industry contacts who later helped make our Huawei and Keystrike sessions possible.</span>
+        </li>
+        <li style="--r:1.5">
+          <button class="ph" style="--r:1.5" data-group="digi" data-id="digi-health"><img src="assets/digi-health.webp" width="1280" height="853" loading="lazy" alt="The audience at the Digi-Health Lab Symposium, listening to Professor Fehmida Hussain"></button>
+          <strong>Digi-Health Lab Symposium 2026</strong>
+          <span>Attended talks on health informatics, smart diagnostics and the future of digital health.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ CERTIFICATES + GALLERY ============ -->
+    <section class="wrap section" id="certificates" aria-labelledby="cert-h">
+      <div class="head">
+        <h2 id="cert-h">Certificates</h2>
+        <p>Open any certificate to read it in full.</p>
+      </div>
+      <ul class="papers">
+        <li><button class="ph paper" data-group="certs" data-id="cyberwave-cert"><img src="assets/cyberwave-cert.webp" width="1280" height="904" loading="lazy" alt="Cyberwave certificate of completion"></button><strong>Physical AI Cohort</strong><span>Cyberwave Builders Program</span></li>
+        <li><button class="ph paper" data-group="certs" data-id="safe-ai"><img src="assets/safe-ai.webp" width="1600" height="1131" loading="lazy" alt="Safe AI Cup certificate of participation"></button><strong>Safe AI Cup 2026</strong><span>University of Dubai, 3 June 2026</span></li>
+        <li><button class="ph paper" data-group="certs" data-id="voice-cert"><img src="assets/voice-cert.webp" width="1280" height="923" loading="lazy" alt="Student Voice Leader certificate"></button><strong>Student Voice Leader</strong><span>Middlesex University Dubai, 2025 to 2026</span></li>
+        <li><button class="ph paper" data-group="certs" data-id="gaotek-cert"><img src="assets/gaotek-cert.webp" width="1287" height="994" loading="lazy" alt="GAOTek content writing team leader certificate"></button><strong>Content Writing Team Leader</strong><span>GAOTek Inc., August 2025</span></li>
+        <li><button class="ph paper" data-group="certs" data-id="ground-cert"><img src="assets/ground-cert.webp" width="1600" height="1131" loading="lazy" alt="Building Satellite Ground Station workshop certificate"></button><strong>Building Satellite Ground Station</strong><span>STARS Lab workshop, 8 July 2026</span></li>
+        <li><button class="ph paper" data-group="certs" data-id="radio-cert"><img src="assets/radio-cert.webp" width="1584" height="1224" loading="lazy" alt="Radio Signals workshop certificate"></button><strong>Radio Signals: Seeing the Unseen Waves</strong><span>STARS Lab workshop, 4 October 2026</span></li>
+      </ul>
+    </section>
+
+    <section class="wrap section" id="gallery">
+      <div class="head">
+        <h2>Through my lens</h2>
+        <p>Every moment has a story. These are the people, projects and places that make up mine.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter photographs"></div>
+      <p class="sr" id="gallery-status" role="status"></p>
+      <div class="masonry" id="gallery-grid"></div>
+      <p class="more-row"><button class="btn" id="more" hidden>Show more photographs</button></p>
+      <noscript><p>The filterable gallery needs JavaScript. Every project and event above still shows its photographs.</p></noscript>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Let's build something meaningful.</h2>
+          <p class="lead">I'm always open to learning, research, collaboration and conversations about the future of AI. Say hello, I'd love to hear what you're working on.</p>
+          <p class="hand">the journey is just getting started</p>
+        </div>
+        <ul class="ways">
+          <li><a href="mailto:emaansfatima1@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>Email me</strong>emaansfatima1@gmail.com</span><svg class="icon go" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="tel:+971523080212"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><span><strong>Call or message</strong>+971 52 308 0212</span><svg class="icon go" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/emaan-fatima-798229334/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg><span><strong>Connect on LinkedIn</strong>emaan-fatima-798229334</span><svg class="icon go" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://github.com/emaans101" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span><strong>See my code on GitHub</strong>emaans101</span><svg class="icon go" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/company/network-i-app/posts/" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-bulb"/></svg><span><strong>Follow Network.I</strong>network-i-app on LinkedIn</span><svg class="icon go" aria-hidden="true"><use href="#i-out"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#home">emaan<b>.</b></a>
+        <p>AI and Data Science student at Middlesex University Dubai. Working on Physical AI, robotics and Network.I.</p>
+        <p><a href="mailto:emaansfatima1@gmail.com">emaansfatima1@gmail.com</a><br><a href="tel:+971523080212">+971 52 308 0212</a></p>
+      </div>
+      <nav aria-label="Footer: work"><h2>Work</h2><a href="#pickerbot">PickerBot</a><a href="#quadruped">Autonomous quadruped</a><a href="#ayn">Ayn</a><a href="#rta-pulse">RTA Pulse</a><a href="#startup">Network.I</a></nav>
+      <nav aria-label="Footer: about"><h2>About</h2><a href="#about">My story</a><a href="#skills">Skills</a><a href="#milestones">Milestones</a><a href="#experience">Experience</a></nav>
+      <nav aria-label="Footer: more"><h2>More</h2><a href="#speaking">Speaking</a><a href="#certificates">Certificates</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="wrap foot-end"><span>© 2026 Emaan Fatima. Made with curiosity in Dubai.</span><a href="#home"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>Back to top</a></div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Photo viewer">
+    <button class="round close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="round prev" aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+    <figure>
+      <img id="light-img" alt="">
+      <figcaption aria-live="polite"><span id="light-caption"></span><span id="light-count"></span></figcaption>
+    </figure>
+    <button class="round next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+  </dialog>
+
+  <script src="gallery.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
