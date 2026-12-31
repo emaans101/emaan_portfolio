@@ -452,6 +452,15 @@ html:not(.js) .stage, html:not(.js) .bench-actions { display: none; }
 .startup { margin-top: var(--space); padding-block: clamp(64px, 9vw, 120px); background: radial-gradient(70% 120% at 100% 0, rgb(63 123 255 / .34), transparent 70%), radial-gradient(60% 120% at 60% 100%, rgb(180 76 245 / .3), transparent 70%), #150a26; }
 .startup-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: center; }
 .startup-grid > div > * + * { margin-top: 22px; }
+.built { display: grid; grid-template-columns: minmax(0, 7.5fr) minmax(0, 4.5fr); gap: clamp(32px, 5vw, 72px); align-items: center; margin-top: clamp(64px, 8vw, 110px); }
+.built-shots { position: relative; display: block; padding: 0 9% 7% 0; }
+.built-shots img { display: block; height: auto; transition: transform .6s var(--ease); }
+.built-shots .desk { width: 100%; border-radius: 10px; }
+.built-shots .hand-held { position: absolute; right: 0; bottom: 0; width: 22%; border: 5px solid #150a26; border-radius: 22px; box-shadow: 0 20px 50px rgb(5 1 12 / .6); }
+@media (hover: hover) { .built-shots:hover .hand-held { transform: translateY(-12px); } }
+.built h3 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); line-height: 1.08; }
+.built h3 ~ * { margin-top: 20px; }
+@media (max-width: 860px) { .built { grid-template-columns: minmax(0, 1fr); } }
 .app { display: flex; align-items: center; gap: 18px; color: var(--muted); }
 .app strong { display: block; color: var(--pearl); font-size: 1.5rem; line-height: 1.3; }
 .app-icon { flex: none; width: 84px; height: 84px; border-radius: 22px; overflow: hidden; }
